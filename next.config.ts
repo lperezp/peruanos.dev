@@ -119,6 +119,11 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'cdn.sessionize.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'docs.google.com',
+        pathname: '/forms-images-rt/**',
       }
     ],
   },

@@ -3478,5 +3478,23 @@ export const EVENTS: IEvent[] = [
       "Networking"
     ],
     "organizer": "Rimac Design"
+  },
+  {
+    "title": "ELMT Day 2026",
+    "description": "El ELMT Day 2026, organizado por las carreras de Ingeniería Electrónica e Ingeniería Mecatrónica de UTEC, es un espacio de encuentro académico y tecnológico que reúne a especialistas, profesionales, representantes de empresas y estudiantes para compartir conocimientos, experiencias y avances en distintas áreas de la ingeniería.\n\nEl evento comprende dos actividades principales:\n🎤 Conferencias especializadas: Participación de representantes de empresas e instituciones nacionales e internacionales, quienes compartirán conocimientos, experiencias y perspectivas sobre tendencias, desarrollos y aplicaciones tecnológicas en sus respectivos campos.\n🤖 Feria de proyectos: Exhibición de aproximadamente 30 proyectos desarrollados por estudiantes de Ingeniería Electrónica e Ingeniería Mecatrónica de UTEC, que muestran la aplicación de conocimientos y capacidades de ingeniería en el desarrollo de soluciones tecnológicas.\n\nInformación del evento:\n📅 Fecha: Jueves 03 de diciembre de 2026\n📍 Lugar: UTEC\n🎤 Conferencias: Desde las 9:00 a. m.\n🤖 Feria de proyectos: Desde las 2:00 p. m.\n\nEvento gratuito para internos y externos de UTEC con registro previo en el formulario.",
+    "date": "2026-12-03",
+    "time": "09:00",
+    "location": "UTEC",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://docs.google.com/forms-images-rt/AMfapbnXKjF1kaCpJ-JntsPMNERRwsXrGFIMyCdVvVITACjDHnq2InVqpphWqYp2-1WOHY8Ffc40iyzS2Ct8tO6d_w717WIcHV4hhL8h-N-p4WrnYz9u2RHw1weXVM78vOGPtBwY6kHnNNpUdKe9DwidrmvYw94xCcPKji3PECX-g5gXc5AbUBqXzd0wphFjeFBjAFpH3PS6QNY=w1600",
+    "registration_url": "https://forms.gle/4FEPA19rdzVW1oDh6",
+    "tags": [
+      "Electrónica",
+      "Mecatrónica",
+      "Conferencia",
+      "Tech"
+    ],
+    "organizer": "UTEC"
   }
 ];
