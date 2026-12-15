@@ -3591,5 +3591,25 @@ export const EVENTS: IEvent[] = [
       "Networking"
     ],
     "organizer": "forHuman"
+  },
+  {
+    "title": "Paper Symposium 2026",
+    "description": "Paper Symposium 2026 es un simposio presencial organizado por el capítulo estudiantil IEEE Computer Society PUCP que reúne 11 papers distribuidos en 6 tracks temáticos: AI, Quantum, Visual AI, Blockchain, Security y Finance AI.\n\n📅 Miércoles 16 de diciembre de 2026 | 🕒 2:45 PM - 6:00 PM\n📍 Auditorio de la Facultad de Ciencias e Ingeniería, Campus PUCP (Av. Universitaria 1801, San Miguel)\n🎟️ Nota: El registro para externos en Luma se encuentra cerrado; si formas parte de la comunidad PUCP, puedes ingresar al Auditorio de Ciencias e Ingeniería desde las 3:00 PM.",
+    "date": "2026-12-16",
+    "time": "14:45",
+    "location": "Auditorio de la Facultad de Ciencias e Ingeniería, Campus PUCP, Av. Universitaria 1801, San Miguel",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://images.lumacdn.com/uploads/o8/8f5119bb-4a50-45d4-b4a7-6be08c12d875.png",
+    "registration_url": "https://luma.com/8l3ng2rn",
+    "tags": [
+      "AI",
+      "Quantum",
+      "Blockchain",
+      "Security",
+      "Investigación",
+      "PUCP"
+    ],
+    "organizer": "IEEE Computer Society PUCP"
   }
 ];
