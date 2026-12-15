@@ -3496,5 +3496,100 @@ export const EVENTS: IEvent[] = [
       "Tech"
     ],
     "organizer": "UTEC"
+  },
+  {
+    "title": "AWS Pre-Fin de Año: Chocolatada de Comunidad",
+    "description": "¡Cerramos el año compartiendo conocimiento, tecnología y espíritu navideño! 🎅✨\n\nTe invitamos a nuestra Chocolatada de Comunidad, un encuentro especial organizado por AWS User Group AI Perú y AWS SBG UNI, donde reuniremos a estudiantes, profesionales, entusiastas de la tecnología y miembros de la comunidad AWS para compartir una tarde llena de aprendizaje, networking y sorpresas.\n\n¿Qué tendremos?\n- ☁️ AWS re:Invent Recap + sorteos de AWS Credits y swag del re:Invent\n- 🎤 Cómo ser AWS Community Builders y sus beneficios + sorteo de 100 USD en créditos\n- 💬 Ronda de micro abierto de aprendizajes y desafíos 2026 en AWS + sorteo de 1 libro\n- 🤖 KiroCrew y cómo trabajar orquestando (conversatorio y micro abierto) + sorteos de 200 USD en créditos\n- ☕ Sorteos, networking y chocolatada navideña gratuita\n\n📅 Martes 15 de diciembre de 2026 | 🕔 5:00 PM - 7:00 PM\n📍 Facultad de Ingeniería Eléctrica y Electrónica - UNI (Puerta 5, ingreso peatonal o con auto)\n🎟️ Ingreso libre con registro previo en Meetup.",
+    "date": "2026-12-15",
+    "time": "17:00",
+    "location": "Facultad de Ingeniería Eléctrica y Electrónica - UNI, Rímac",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://secure.meetupstatic.com/photos/event/8/1/d/4/highres_537513236.webp?w=3840",
+    "registration_url": "https://www.meetup.com/aws-ug-machine-learning-latam/events/317723882/",
+    "tags": [
+      "AWS",
+      "IA",
+      "Machine Learning",
+      "Cloud",
+      "Networking"
+    ],
+    "organizer": "AWS UG AI Perú & AWS SBG UNI"
+  },
+  {
+    "title": "FlutterConf Perú 2026",
+    "description": "Una edición lite para 50 personas: un día entero de Flutter y Dart en Lima, con seis charlas en un solo escenario en Bloom Tower (Magdalena del Mar).\n\nAgenda destacada:\n- Flutter en tiempos de IA (Keynote) – Diego Velásquez\n- Flutter Internals – Hansy Schmitt\n- Adiós platform channels: interop nativo directo con FFIgen y JNIgen – Alejandro Cumpa\n- De desarrollador a arquitecto de agentes: reinventando el desarrollo móvil – Samuel Mauricio\n- Cómo crear una interfaz de voz con Flutter y Gemini Live API – Brian Castillo (Taya)\n- Wingardium Flutterosa: conjurando aplicaciones móviles con IA – Angela Enciso (Arkenna CodeLab)\n\nIncluye coffee break, networking con dinámica y foto grupal con Dash.\n\n📅 Sábado 19 de diciembre de 2026 | 🕘 9:00 AM - 3:00 PM\n📍 Bloom Tower, Flora Tristán 310, piso 16, Magdalena del Mar\n🎟️ Entrada: S/ 30.00 (50 cupos).",
+    "date": "2026-12-19",
+    "time": "09:00",
+    "location": "Bloom Tower, Flora Tristán 310, piso 16, Magdalena del Mar",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://flutterperu.com/social/og-1200x630.png?v=e987075098",
+    "registration_url": "https://flutterperu.com/",
+    "tags": [
+      "Flutter",
+      "Dart",
+      "Mobile",
+      "IA",
+      "Conferencia"
+    ],
+    "organizer": "Flutter Perú"
+  },
+  {
+    "title": "Arequipa, Peru - Clerk Workshop",
+    "description": "Workshop presencial de la comunidad Clerk en Arequipa. Clerk es una suite completa de interfaces embebibles, APIs flexibles y paneles de administración para autenticar y gestionar usuarios. Únete a esta sesión práctica para aprender y conectar con la comunidad tech local.\n\n📅 Viernes 18 de diciembre de 2026 | 🕓 4:00 PM - 6:30 PM\n📍 JAKU EMPRENDE UNSA, Arequipa 115, Arequipa\n🎟️ Ingreso gratuito con registro previo en Luma.",
+    "date": "2026-12-18",
+    "time": "16:00",
+    "location": "JAKU EMPRENDE UNSA, Arequipa 115",
+    "city": "Arequipa",
+    "type": "Presencial",
+    "image_url": "https://images.lumacdn.com/uploads/b4/aa344f85-c287-4d05-a3cf-eb651391a654.png",
+    "registration_url": "https://luma.com/clerk-u622",
+    "tags": [
+      "Clerk",
+      "Web",
+      "Autenticación",
+      "Workshop",
+      "Tech"
+    ],
+    "organizer": "Clerk"
+  },
+  {
+    "title": "Lima, Peru - Clerk Meetup",
+    "description": "Encuentro presencial de la comunidad Clerk en Lima. Clerk es una suite completa de interfaces embebibles, APIs flexibles y paneles de administración para autenticar y gestionar usuarios. Únete para conectar con desarrolladores de la comunidad local y conocer más sobre autenticación y gestión de usuarios.\n\n📅 Sábado 19 de diciembre de 2026 | 🕒 3:00 PM - 7:00 PM\n📍 Universidad de Ingeniería y Tecnología (UTEC), Jr. Medrano Silva 165, Barranco\n🎟️ Ingreso gratuito con registro previo en Luma.",
+    "date": "2026-12-19",
+    "time": "15:00",
+    "location": "Universidad de Ingeniería y Tecnología (UTEC), Jr. Medrano Silva 165, Barranco",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://images.lumacdn.com/uploads/9s/21df407e-7b6b-4892-ac11-c9a1c826ee46.png",
+    "registration_url": "https://luma.com/clerk-crdd",
+    "tags": [
+      "Clerk",
+      "Web",
+      "Autenticación",
+      "Meetup",
+      "Tech"
+    ],
+    "organizer": "Clerk"
+  },
+  {
+    "title": "Summer Camp de forHuman",
+    "description": "Un día en la playa para aprender y crear junto a forHuman, dirigido a personas que diseñan, desarrollan o lideran productos digitales (no se requiere experiencia previa en código).\n\nAgenda destacada:\n- 10:30 · Taller de GitHub – Fiorella Cisneros (UI-Front-end Developer)\n- 12:00 · Design Engineering 101 – Renzo Perez (Brand Strategist & Automator)\n- 15:30 · Pull Party\n- 16:30 · Diseñando agentes de IA – Luis Angel Quispe Navarro (UX & Conversacional AI Designer)\n- 17:00 · Vision board – Dani Rosas (Creative Strategist)\n- 17:30 · Chocolatada navideña\n\nIncluye minivan ida y vuelta desde el Museo de la Nación (Av. Javier Prado, abordaje 07:15, salida 07:30, retorno 18:30), desayuno, almuerzo, chocolatada navideña y certificado.\n\n📅 Sábado 19 de diciembre de 2026 | 🕖 7:15 AM - 6:30 PM\n📍 Condominio Playa Azul (cerca de Asia, sur de Lima)\n🎟️ Entrada: $65 USD Early Bird ($90 USD regular).",
+    "date": "2026-12-19",
+    "time": "07:15",
+    "location": "Condominio Playa Azul (cerca de Asia, salida desde Museo de la Nación, Av. Javier Prado)",
+    "city": "Lima",
+    "type": "Presencial",
+    "image_url": "https://summercamp.forhuman.studio/opengraph-image.jpg?opengraph-image.2y2dfrpcbpz6c.jpg",
+    "registration_url": "https://summercamp.forhuman.studio/",
+    "tags": [
+      "Design Engineering",
+      "GitHub",
+      "IA",
+      "UX",
+      "Networking"
+    ],
+    "organizer": "forHuman"
   }
 ];
