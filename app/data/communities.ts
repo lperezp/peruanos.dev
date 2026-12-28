@@ -791,5 +791,31 @@ export const COMMUNITIES: ICommunity[] = [
                 "instagram": ""
             }
         }
+    },
+    {
+        "name": "Chamba Lab",
+        "description": "Comunidad tech online en Discord para conectar, inspirarte y crecer en tu carrera. Compartimos feedback de CV, LinkedIn y GitHub, recursos, proyectos open source y sesiones de Code & Coffee. Empezamos en Perú y estamos abiertos a toda Latinoamérica.",
+        "logo_url": "https://chambalab.org/icon-512.png",
+        "city": "Lima",
+        "topics": [
+            "Career",
+            "Software Development",
+            "Open Source",
+            "AI",
+            "Networking"
+        ],
+        "contact": {
+            "email": "admin@chambalab.org",
+            "website": "https://chambalab.org",
+            "socialMedia": {
+                "github": "https://github.com/Chamba-Lab",
+                "twitter": "https://x.com/chambalabdev",
+                "linkedin": "https://www.linkedin.com/company/chambalab",
+                "discord": "https://chambalab.org/discord",
+                "facebook": "",
+                "youtube": "",
+                "instagram": ""
+            }
+        }
     }
 ];
