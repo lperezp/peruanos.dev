@@ -122,6 +122,10 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
+        hostname: 'speeddemon.dev',
+      },
+       {
+        protocol: 'https',
         hostname: 'chambalab.org',
       },
       {

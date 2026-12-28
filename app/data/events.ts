@@ -2,6 +2,24 @@ import { IEvent } from "../models/event.model";
 
 export const EVENTS: IEvent[] = [
   {
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "description": "Hackatón online y gratuito (18+) para hacer rápidos Lua, Perl, Tcl y 33 lenguajes lentos más, sin JIT ni compilador nativo. Incluye un día de práctica y una carrera de 48 horas por San Francisco en 3D en tiempo real, con equipos de 1 a 4 personas. Inicio: 29 ene 2027, 10:00 PET (15:00 UTC). Cierre: 1 feb 2027. El formulario, las reglas y la carrera son en inglés.",
+    "date": "2027-01-29",
+    "time": "10:00",
+    "location": "Online",
+    "city": "Virtual",
+    "type": "Virtual",
+    "image_url": "https://speeddemon.dev/2027/share.jpg",
+    "registration_url": "https://speeddemon.dev/2027/mx/?utm_source=pe-peruanos",
+    "tags": [
+      "Hackathon",
+      "AI",
+      "Performance",
+      "Online"
+    ],
+    "organizer": "Hackathon Raptors"
+  },
+  {
     "title": "F13: Code Summit",
     "description": "En F13 buscamos de crear una conferencia hecha por y para programadores, sin importar tu stack tecnológico o especialidad. Como la tecla F13 que no existe en tu teclado, buscamos llenar ese vacío que falta en el ecosistema tech peruano.",
     "date": "2026-09-12",
