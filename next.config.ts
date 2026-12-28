@@ -119,6 +119,10 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'cdn.sessionize.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'chambalab.org',
       }
     ],
   },
