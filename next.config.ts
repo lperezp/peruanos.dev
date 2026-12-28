@@ -123,6 +123,18 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'chambalab.org',
+      },
+      {
+        hostname: 'docs.google.com',
+        pathname: '/forms-images-rt/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'flutterperu.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'summercamp.forhuman.studio',
       }
     ],
   },
