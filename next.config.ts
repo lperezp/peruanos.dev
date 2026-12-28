@@ -122,6 +122,9 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
+        hostname: 'chambalab.org',
+      },
+      {
         hostname: 'docs.google.com',
         pathname: '/forms-images-rt/**',
       },
